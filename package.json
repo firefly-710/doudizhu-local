@@ -1,0 +1,1 @@
+{"description":"Dou Dizhu local small model: self-play RL champion + PIMC search + expert-iteration distillation (pure JS, zero deps)","license":"MIT","main":"play.js","name":"doudizhu-local-model","scripts":{"play":"node play.js","selfcheck":"node selfcheck.js"},"version":"1.0.0"}

@@ -1,0 +1,72 @@
+{
+ "diagGames": 4000,
+ "groups": [
+  {
+   "group": 1,
+   "ckptGames": 200000,
+   "diagGames": 4000,
+   "diag": {
+    "farmerWinRate": 0.386,
+    "planeChooseRate": 0.645,
+    "planeOpp": 124,
+    "counterRate": 0.408,
+    "counterOpp": 76,
+    "avoidableSingleLeadRateL1": 0,
+    "leadL1Choice": 2121
+   },
+   "sec": 63
+  },
+  {
+   "group": 2,
+   "ckptGames": 200000,
+   "diagGames": 4000,
+   "diag": {
+    "farmerWinRate": 0.385,
+    "planeChooseRate": 0.5,
+    "planeOpp": 122,
+    "counterRate": 0.333,
+    "counterOpp": 63,
+    "avoidableSingleLeadRateL1": 0,
+    "leadL1Choice": 1768
+   },
+   "sec": 62.9
+  },
+  {
+   "group": 3,
+   "ckptGames": 200000,
+   "diagGames": 4000,
+   "diag": {
+    "farmerWinRate": 0.459,
+    "planeChooseRate": 0.818,
+    "planeOpp": 110,
+    "counterRate": 0.378,
+    "counterOpp": 98,
+    "avoidableSingleLeadRateL1": 0,
+    "leadL1Choice": 1466
+   },
+   "sec": 61.3
+  },
+  {
+   "group": 4,
+   "ckptGames": 200000,
+   "diagGames": 4000,
+   "diag": {
+    "farmerWinRate": 0.395,
+    "planeChooseRate": 0.602,
+    "planeOpp": 133,
+    "counterRate": 0.457,
+    "counterOpp": 92,
+    "avoidableSingleLeadRateL1": 0,
+    "leadL1Choice": 1801
+   },
+   "sec": 65.1
+  }
+ ],
+ "bestGroup": 3,
+ "bestInternalLandlordWinRate": 0.566,
+ "internalGames": 4000,
+ "internalSec": 59.4,
+ "championLandlord": "v4-2-ckpt.json",
+ "championFarmers": "v4-4-ckpt.json",
+ "finishedAt": "2026-12-27T08:04:24.421Z"
+}

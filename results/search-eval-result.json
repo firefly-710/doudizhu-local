@@ -1,0 +1,170 @@
+{
+ "method": "PIMC Monte Carlo search on champion trio (v4-2L + v4-4F + hard rule), weights unmodified",
+ "config": {
+  "K": 8,
+  "detsBase": 32,
+  "detsEndgame": "64 (<=12 cards) / 128 (<=7 cards)",
+  "rolloutPolicy": "champion greedy + hard rule, all seats, to terminal",
+  "candidateRule": "top-K by policy score after hard-rule filter, plus pass/bomb/rocket forced in",
+  "determinization": "unseen = deck - own hand - played, random split by remaining counts; bottom cards in unseen pool for farmer searcher; search fn receives visible info only",
+  "marginSkip": 3.0,
+  "commonDeterminizationsAcrossCandidates": true
+ },
+ "smoke": {
+  "benchMsPerRolloutGameLocal": 6.64,
+  "benchMsPerRolloutGamecloud VM": 7.17,
+  "greedyRollout50g": {
+   "farmerWinRate": 0.52,
+   "secPerGame": 2.5,
+   "avgStepMsSearched": 431.5,
+   "detsBase": 16
+  },
+  "temp05Rollout50g": {
+   "farmerWinRate": 0.52,
+   "secPerGame": 6.82,
+   "avgStepMsSearched": 1205.8,
+   "detsBase": 16
+  },
+  "rolloutChoice": "greedy: same smoke strength, 2.7x faster, lower variance per determinization"
+ },
+ "mainEvalSearchFarmersVsChampionLandlord": {
+  "games": 1000,
+  "landlordWins": 405,
+  "landlordWinRate": 0.405,
+  "farmerWinRate": 0.595,
+  "decisions": 23454,
+  "searched": 5951,
+  "rollouts": 1125696,
+  "avgStepMsAll": 99.3,
+  "avgStepMsSearched": 391.5,
+  "shards": [
+   {
+    "seed": 1001,
+    "games": 250,
+    "landlordWins": 114,
+    "sec": 566.7,
+    "decisions": 5952,
+    "searched": 1463,
+    "rollouts": 276320,
+    "avgCand": 5.38,
+    "avgStepMsAll": 95.1,
+    "avgStepMsSearched": 386.8
+   },
+   {
+    "seed": 1002,
+    "games": 250,
+    "landlordWins": 88,
+    "sec": 603.7,
+    "decisions": 5898,
+    "searched": 1536,
+    "rollouts": 289088,
+    "avgCand": 5.49,
+    "avgStepMsAll": 102.2,
+    "avgStepMsSearched": 392.6
+   },
+   {
+    "seed": 1003,
+    "games": 250,
+    "landlordWins": 103,
+    "sec": 565.2,
+    "decisions": 5742,
+    "searched": 1424,
+    "rollouts": 272192,
+    "avgCand": 5.52,
+    "avgStepMsAll": 98.3,
+    "avgStepMsSearched": 396.4
+   },
+   {
+    "seed": 1004,
+    "games": 250,
+    "landlordWins": 100,
+    "sec": 597.3,
+    "decisions": 5862,
+    "searched": 1528,
+    "rollouts": 288096,
+    "avgCand": 5.41,
+    "avgStepMsAll": 101.7,
+    "avgStepMsSearched": 390.3
+   }
+  ]
+ },
+ "subEvalSearchLandlordVsChampionFarmers": {
+  "games": 500,
+  "landlordWins": 328,
+  "landlordWinRate": 0.656,
+  "farmerWinRate": 0.344,
+  "decisions": 6051,
+  "searched": 1772,
+  "rollouts": 363872,
+  "avgStepMsAll": 169.7,
+  "avgStepMsSearched": 579.5,
+  "shards": [
+   {
+    "seed": 2001,
+    "games": 125,
+    "landlordWins": 84,
+    "sec": 247.6,
+    "decisions": 1494,
+    "searched": 436,
+    "rollouts": 89728,
+    "avgCand": 6.19,
+    "avgStepMsAll": 165.4,
+    "avgStepMsSearched": 566.8
+   },
+   {
+    "seed": 2002,
+    "games": 125,
+    "landlordWins": 77,
+    "sec": 256.2,
+    "decisions": 1582,
+    "searched": 457,
+    "rollouts": 93536,
+    "avgCand": 6.15,
+    "avgStepMsAll": 161.7,
+    "avgStepMsSearched": 559.7
+   },
+   {
+    "seed": 2003,
+    "games": 125,
+    "landlordWins": 82,
+    "sec": 269.8,
+    "decisions": 1518,
+    "searched": 457,
+    "rollouts": 93952,
+    "avgCand": 6.18,
+    "avgStepMsAll": 177.5,
+    "avgStepMsSearched": 589.6
+   },
+   {
+    "seed": 2004,
+    "games": 125,
+    "landlordWins": 85,
+    "sec": 255.0,
+    "decisions": 1457,
+    "searched": 422,
+    "rollouts": 86656,
+    "avgCand": 6.32,
+    "avgStepMsAll": 174.7,
+    "avgStepMsSearched": 603.3
+   }
+  ]
+ },
+ "baseline": {
+  "farmerWinRate": 0.4323,
+  "landlordWinRate": 0.5677,
+  "internalLandlordWinRate": 0.5635
+ },
+ "successStandard": {
+  "farmerWinRateMin": 0.48,
+  "avgStepSecMax": 3
+ },
+ "verdict": {
+  "farmerWinRate": 0.595,
+  "improvementPp": 16.3,
+  "sigmaPp": 1.57,
+  "zScore": 10.4,
+  "landlordImprovementPp": 8.8,
+  "passed": true
+ },
+ "finishedAt": "2026-12-27T09:31:01Z"
+}

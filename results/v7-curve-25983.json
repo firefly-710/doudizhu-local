@@ -1,0 +1,332 @@
+[
+  {
+    "games": 0,
+    "selfLandlordWinRate": 0.554,
+    "champLandlordVsNewFarmers": 0.588,
+    "exploiterVsNewFarmers": 0.588,
+    "diagVsChamp": {
+      "farmerWinRate": 0.429,
+      "planeChooseRate": 0.692,
+      "planeOpp": 26,
+      "counterRate": 0.895,
+      "counterOpp": 19,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 305
+    }
+  },
+  {
+    "games": 10000,
+    "selfLandlordWinRate": 0.56,
+    "champLandlordVsNewFarmers": 0.572,
+    "exploiterVsNewFarmers": 0.588,
+    "diagVsChamp": {
+      "farmerWinRate": 0.42,
+      "planeChooseRate": 0.75,
+      "planeOpp": 28,
+      "counterRate": 0.706,
+      "counterOpp": 17,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 331
+    }
+  },
+  {
+    "games": 20000,
+    "selfLandlordWinRate": 0.569,
+    "champLandlordVsNewFarmers": 0.586,
+    "exploiterVsNewFarmers": 0.612,
+    "diagVsChamp": {
+      "farmerWinRate": 0.441,
+      "planeChooseRate": 0.742,
+      "planeOpp": 31,
+      "counterRate": 0.739,
+      "counterOpp": 23,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 401
+    }
+  },
+  {
+    "games": 30000,
+    "selfLandlordWinRate": 0.58,
+    "champLandlordVsNewFarmers": 0.563,
+    "exploiterVsNewFarmers": 0.586,
+    "diagVsChamp": {
+      "farmerWinRate": 0.412,
+      "planeChooseRate": 0.686,
+      "planeOpp": 35,
+      "counterRate": 0.588,
+      "counterOpp": 17,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 380
+    }
+  },
+  {
+    "games": 40000,
+    "selfLandlordWinRate": 0.569,
+    "champLandlordVsNewFarmers": 0.571,
+    "exploiterVsNewFarmers": 0.64,
+    "diagVsChamp": {
+      "farmerWinRate": 0.411,
+      "planeChooseRate": 0.857,
+      "planeOpp": 28,
+      "counterRate": 0.313,
+      "counterOpp": 16,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 369
+    }
+  },
+  {
+    "games": 50000,
+    "selfLandlordWinRate": 0.55,
+    "champLandlordVsNewFarmers": 0.544,
+    "exploiterVsNewFarmers": 0.578,
+    "diagVsChamp": {
+      "farmerWinRate": 0.468,
+      "planeChooseRate": 0.68,
+      "planeOpp": 25,
+      "counterRate": 0.923,
+      "counterOpp": 13,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 297
+    }
+  },
+  {
+    "games": 60000,
+    "selfLandlordWinRate": 0.559,
+    "champLandlordVsNewFarmers": 0.583,
+    "exploiterVsNewFarmers": 0.624,
+    "diagVsChamp": {
+      "farmerWinRate": 0.403,
+      "planeChooseRate": 0.605,
+      "planeOpp": 43,
+      "counterRate": 0.833,
+      "counterOpp": 18,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 404
+    }
+  },
+  {
+    "games": 70000,
+    "selfLandlordWinRate": 0.579,
+    "champLandlordVsNewFarmers": 0.577,
+    "exploiterVsNewFarmers": 0.609,
+    "diagVsChamp": {
+      "farmerWinRate": 0.421,
+      "planeChooseRate": 0.654,
+      "planeOpp": 26,
+      "counterRate": 0.455,
+      "counterOpp": 22,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 422
+    }
+  },
+  {
+    "games": 80000,
+    "selfLandlordWinRate": 0.617,
+    "champLandlordVsNewFarmers": 0.601,
+    "exploiterVsNewFarmers": 0.58,
+    "diagVsChamp": {
+      "farmerWinRate": 0.412,
+      "planeChooseRate": 0.718,
+      "planeOpp": 39,
+      "counterRate": 0.619,
+      "counterOpp": 21,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 469
+    }
+  },
+  {
+    "games": 90000,
+    "selfLandlordWinRate": 0.611,
+    "champLandlordVsNewFarmers": 0.609,
+    "exploiterVsNewFarmers": 0.612,
+    "diagVsChamp": {
+      "farmerWinRate": 0.41,
+      "planeChooseRate": 0.767,
+      "planeOpp": 30,
+      "counterRate": 0.577,
+      "counterOpp": 26,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 455
+    }
+  },
+  {
+    "games": 100000,
+    "selfLandlordWinRate": 0.595,
+    "champLandlordVsNewFarmers": 0.58,
+    "exploiterVsNewFarmers": 0.587,
+    "diagVsChamp": {
+      "farmerWinRate": 0.412,
+      "planeChooseRate": 0.833,
+      "planeOpp": 18,
+      "counterRate": 0.467,
+      "counterOpp": 15,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 381
+    }
+  },
+  {
+    "games": 110000,
+    "selfLandlordWinRate": 0.602,
+    "champLandlordVsNewFarmers": 0.614,
+    "exploiterVsNewFarmers": 0.626,
+    "diagVsChamp": {
+      "farmerWinRate": 0.382,
+      "planeChooseRate": 0.56,
+      "planeOpp": 25,
+      "counterRate": 0.474,
+      "counterOpp": 19,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 400
+    }
+  },
+  {
+    "games": 120000,
+    "selfLandlordWinRate": 0.616,
+    "champLandlordVsNewFarmers": 0.641,
+    "exploiterVsNewFarmers": 0.629,
+    "diagVsChamp": {
+      "farmerWinRate": 0.399,
+      "planeChooseRate": 0.679,
+      "planeOpp": 28,
+      "counterRate": 0.643,
+      "counterOpp": 14,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 428
+    }
+  },
+  {
+    "games": 130000,
+    "selfLandlordWinRate": 0.643,
+    "champLandlordVsNewFarmers": 0.603,
+    "exploiterVsNewFarmers": 0.623,
+    "diagVsChamp": {
+      "farmerWinRate": 0.408,
+      "planeChooseRate": 0.742,
+      "planeOpp": 31,
+      "counterRate": 0.25,
+      "counterOpp": 24,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 354
+    }
+  },
+  {
+    "games": 140000,
+    "selfLandlordWinRate": 0.602,
+    "champLandlordVsNewFarmers": 0.604,
+    "exploiterVsNewFarmers": 0.628,
+    "diagVsChamp": {
+      "farmerWinRate": 0.408,
+      "planeChooseRate": 0.771,
+      "planeOpp": 35,
+      "counterRate": 0.316,
+      "counterOpp": 19,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 429
+    }
+  },
+  {
+    "games": 150000,
+    "selfLandlordWinRate": 0.633,
+    "champLandlordVsNewFarmers": 0.603,
+    "exploiterVsNewFarmers": 0.613,
+    "diagVsChamp": {
+      "farmerWinRate": 0.392,
+      "planeChooseRate": 0.619,
+      "planeOpp": 21,
+      "counterRate": 0.333,
+      "counterOpp": 15,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 349
+    }
+  },
+  {
+    "games": 160000,
+    "selfLandlordWinRate": 0.636,
+    "champLandlordVsNewFarmers": 0.61,
+    "exploiterVsNewFarmers": 0.605,
+    "diagVsChamp": {
+      "farmerWinRate": 0.414,
+      "planeChooseRate": 0.741,
+      "planeOpp": 27,
+      "counterRate": 0.385,
+      "counterOpp": 26,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 400
+    }
+  },
+  {
+    "games": 170000,
+    "selfLandlordWinRate": 0.594,
+    "champLandlordVsNewFarmers": 0.63,
+    "exploiterVsNewFarmers": 0.628,
+    "diagVsChamp": {
+      "farmerWinRate": 0.403,
+      "planeChooseRate": 0.524,
+      "planeOpp": 21,
+      "counterRate": 0.389,
+      "counterOpp": 18,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 408
+    }
+  },
+  {
+    "games": 180000,
+    "selfLandlordWinRate": 0.608,
+    "champLandlordVsNewFarmers": 0.593,
+    "exploiterVsNewFarmers": 0.61,
+    "diagVsChamp": {
+      "farmerWinRate": 0.408,
+      "planeChooseRate": 0.614,
+      "planeOpp": 44,
+      "counterRate": 0.316,
+      "counterOpp": 19,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 477
+    }
+  },
+  {
+    "games": 190000,
+    "selfLandlordWinRate": 0.669,
+    "champLandlordVsNewFarmers": 0.617,
+    "exploiterVsNewFarmers": 0.622,
+    "diagVsChamp": {
+      "farmerWinRate": 0.404,
+      "planeChooseRate": 0.722,
+      "planeOpp": 18,
+      "counterRate": 0.263,
+      "counterOpp": 19,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 412
+    }
+  },
+  {
+    "games": 200000,
+    "selfLandlordWinRate": 0.641,
+    "champLandlordVsNewFarmers": 0.617,
+    "exploiterVsNewFarmers": 0.656,
+    "diagVsChamp": {
+      "farmerWinRate": 0.369,
+      "planeChooseRate": 0.621,
+      "planeOpp": 29,
+      "counterRate": 0.478,
+      "counterOpp": 23,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 362
+    }
+  },
+  {
+    "games": 200000,
+    "selfLandlordWinRate": 0.629,
+    "champLandlordVsNewFarmers": 0.628,
+    "exploiterVsNewFarmers": 0.639,
+    "diagVsChamp": {
+      "farmerWinRate": 0.382,
+      "planeChooseRate": 0.643,
+      "planeOpp": 28,
+      "counterRate": 0.25,
+      "counterOpp": 28,
+      "avoidableSingleLeadRateL1": 0,
+      "leadL1Choice": 424
+    }
+  }
+]
