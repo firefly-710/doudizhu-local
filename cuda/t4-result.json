@@ -1,0 +1,66 @@
+{
+  "rules": "classic-distinct-single-attachments",
+  "progress": {
+    "play": 1920000,
+    "bid": 480000,
+    "batches": 2355
+  },
+  "metrics": {
+    "landlord": {
+      "candidate": 0.7633362412452698,
+      "reference": 0.7395763397216797,
+      "delta": 0.023759888485074043,
+      "ci95": [
+        0.021254225213630257,
+        0.02626555175651783
+      ],
+      "n": 65236
+    },
+    "farmerA": {
+      "candidate": 0.2706787884235382,
+      "reference": 0.2604237198829651,
+      "delta": 0.010255074128508568,
+      "ci95": [
+        0.007630300323269293,
+        0.012879847933747843
+      ],
+      "n": 65236
+    },
+    "farmerB": {
+      "candidate": 0.26844075322151184,
+      "reference": 0.2604237198829651,
+      "delta": 0.008017046377062798,
+      "ci95": [
+        0.006940954332459061,
+        0.009093138421666534
+      ],
+      "n": 65236
+    },
+    "deals": 65536,
+    "redeal_rate": 0.00457763671875,
+    "bid": {
+      "candidate": 1.1253204345703125,
+      "reference": -0.010833740234375,
+      "delta": 1.1361541748046875,
+      "ci95": [
+        1.074416123330593,
+        1.197892226278782
+      ],
+      "n": 65536,
+      "redeal_rate": 3.0517578125e-05,
+      "reference_redeal_rate": 0.0046234130859375,
+      "landlord_rate": 0.7935028076171875
+    }
+  },
+  "hardware": {
+    "device": "Tesla T4",
+    "batch": 1024,
+    "trainingDealsPerSecond": 53220,
+    "trainingProcessSmUtilizationPercent": 83.0,
+    "deviceUtilizationPercentWithConcurrentLegacyTraining": 96.3
+  },
+  "evaluationSeeds": {
+    "development": 730278035715,
+    "holdout": 1055908434103
+  }
+}
